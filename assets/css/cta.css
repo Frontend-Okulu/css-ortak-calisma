@@ -1,0 +1,43 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.container {
+  background-color: black;
+  width: 1110px; 
+  display: flex;
+}
+
+section {
+  padding-top: 83px;
+  padding-bottom: 82px;
+  padding-left: 96px;
+  color: white;
+  width: 508px;
+  margin-right: 76px;
+}
+
+section h1 { 
+  font-size: 40px;
+  margin-bottom: 24px;
+
+}
+
+section a {
+  color: white;
+  text-decoration: none;
+  background-color: #DC3545;
+  padding-inline: 72px;
+  padding-block: 16px;
+  font-size: x-large;
+  display: inline-block;
+  border-radius: 3px;
+}
+
+img { 
+  padding-top: 32px;
+}
+
+
